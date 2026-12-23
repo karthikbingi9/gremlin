@@ -1,0 +1,13 @@
+/private/
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.mp3
+*.png
+*.jpg
+*.webp
+*.blend*
+.env*
+__pycache__/
+.venv/
